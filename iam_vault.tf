@@ -40,8 +40,7 @@ resource "aws_iam_role_policy" "vault_kms_unseal" {
         Action = [
           "kms:Decrypt",
           "kms:Encrypt",
-          "kms:DescribeKey",
-          "kms:GenerateDataKey",
+          "kms:DescribeKey"
         ]
         Resource = aws_kms_key.vault_unseal.arn
       }
