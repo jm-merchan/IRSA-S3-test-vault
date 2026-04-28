@@ -1,0 +1,14 @@
+*.hclic
+keys.txt
+.terraform/
+manifest/aws-snapshot.json
+*.terraform*
+*.tfstate*
+*.tfvars
+.terraform.lock.hcl
+*.log
+*.tfvars.json
+*.tfstate.backup
+*.tfvars.backup
+*.tfvars.json.backup
+*.tfstate.backup
